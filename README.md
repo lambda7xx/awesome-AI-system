@@ -68,6 +68,7 @@ This repo is motivated by [awesome tensor compilers](https://github.com/merrymer
 | Woosuk Kwon| UC Berkeley | [![Website](https://img.shields.io/badge/Website-9cf)](https://woosuk.me/) |
 | Zihao Ye | University of Washington  | [![Website](https://img.shields.io/badge/Website-9cf)](https://homes.cs.washington.edu/~zhye/) |
 | Amey Agrawal | Georgia Tech | [![Website](https://img.shields.io/badge/Website-9cf)](https://ameya.info/) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
 
 
 ### LLM Serving Framework
